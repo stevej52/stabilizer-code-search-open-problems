@@ -360,7 +360,8 @@ Sources: `cap-products\README.md` ("Searches that found nothing above the known 
 ### 4.11 Pattern ideas suggested by Steven Joseph Johnson
 
 Steven Joseph Johnson, who directed the work, suggested several geometric and physical patterns as code designs
-(among them the Mobius strip). The agents turned each into a precise construction, controlled it against known codes
+(among them three of his starting ideas: the Mobius strip, the piano pattern, and Brennan's 1905 twin-gyrostat
+linkage as a gear pair). The agents turned each into a precise construction, controlled it against known codes
 and searched it. Three of the four leading holds at the end of
 28 December came from these ideas: [[118,58,12]] from the gear (GEAR1), [[126,82,9]] from the piano (CHORD2), and
 [[75,43,8]] first from the waves (WAVE1) and again from the arithmetic of check patterns (ARITH-GRID, under which

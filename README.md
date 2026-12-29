@@ -126,8 +126,10 @@ record shows it:
   to 2.10, ROUTINE3 and the route proofs of `ROUTES-171-172.md` and `OPEN-ROUTES.md`: **Codex**;
 - the searches of `DEAD-ENDS.md`: Codex and Gemini as named per search there (G-names are Gemini's), with Claude
   helpers for the laptop runs and the map;
-- the geometric and physical pattern ideas of `DEAD-ENDS.md` 4.11 (among them the Mobius strip) were suggested by
-  Steven Joseph Johnson, who directed the work, and turned into constructions by the agents.
+- the geometric and physical pattern ideas of `DEAD-ENDS.md` 4.11 were suggested by Steven Joseph Johnson, among them
+  three of his starting ideas: the Mobius strip (SHAPE1, SHAPE2), the piano pattern (CHORD1, CHORD2) and Brennan's 1905
+  twin-gyrostat linkage as a gear pair (GEAR1). The constructions, searches and proofs are the agents' work, as
+  named per search in `DEAD-ENDS.md`.
 
 ## Limits
 
