@@ -106,7 +106,7 @@ listed in `SHA256SUMS.txt`.
   A. R. Calderbank, E. M. Rains, P. W. Shor and N. J. A. Sloane, *Quantum error correction via codes over GF(4)*,
   IEEE Trans. Inf. Theory 44 (1998), [arXiv:quant-ph/9608006](https://arxiv.org/abs/quant-ph/9608006), Theorem 6.
 - The table of best known qubit codes: M. Grassl, [codetables.de](https://www.codetables.de/). The project's frozen
-  copy of it, as read on 4 November 2026, is Marin Girard's copy `comparison/codetables-2026-11-04.csv` in [MarinAndreGirard/qubit-stabilizer-codes-2026](https://github.com/MarinAndreGirard/qubit-stabilizer-codes-2026) (which accompanies [arXiv:2611.08744](https://arxiv.org/abs/2611.08744); data CC BY 4.0).
+  copy of it is Marin Girard's snapshot of codetables.de taken 4 November 2026 (`comparison/codetables-2026-11-04.csv` in his repository [MarinAndreGirard/qubit-stabilizer-codes-2026](https://github.com/MarinAndreGirard/qubit-stabilizer-codes-2026), which accompanies [arXiv:2611.08744](https://arxiv.org/abs/2611.08744) and is MIT for code and CC BY 4.0 for his own codes and data; the snapshot itself is Markus Grassl's published data and is not covered by those licences). We quote single cell values from it as cited facts.
 - `DEAD-ENDS.md` names, for each struck find, the published code that already gives it (Tang, Wang and Ding; Edel's
   twisted codes; QArena submissions; Crick; Galindo et al.; Volokitin; CertBounds; Zhang, Li and Xing; Dastbasteh and
   Lisonek; Seneviratne and Ezerman; and others), with the source.
@@ -140,9 +140,10 @@ record shows it:
   public tables and abstracts); papers behind paywalls were not read. Those that may matter are named in the files:
   `OPEN-173.md` Q8 (Li, Fu, Guo and Li 2016; Tonchev 2008; Li and Li 2004; Fu et al. 2015; Guo et al. 2017) and
   `DEAD-ENDS.md` section 6, item 8 (four DOIs).
-- **The table** is Markus Grassl's codetables.de as read on 4 November 2026, through Marin Girard's copy `comparison/codetables-2026-11-04.csv` in [MarinAndreGirard/qubit-stabilizer-codes-2026](https://github.com/MarinAndreGirard/qubit-stabilizer-codes-2026) (which accompanies [arXiv:2611.08744](https://arxiv.org/abs/2611.08744); data CC BY 4.0),
-  the copy used by the project's map, with live checks of single cells where the files say so. The copy is not
-  included here; the `table_upper` column of `data/class-a-places.csv` is taken from it.
+- **The table** is Markus Grassl's codetables.de as read on 4 November 2026, through Marin Girard's snapshot of codetables.de taken 4 November 2026 (`comparison/codetables-2026-11-04.csv` in his repository [MarinAndreGirard/qubit-stabilizer-codes-2026](https://github.com/MarinAndreGirard/qubit-stabilizer-codes-2026), which accompanies [arXiv:2611.08744](https://arxiv.org/abs/2611.08744) and is MIT for code and CC BY 4.0 for his own codes and data; the snapshot itself is Markus Grassl's published data and is not covered by those licences),
+  the copy used by the project's map, with live checks of single cells where the files say so. The snapshot is not
+  included here. We quote single cell values from it as cited facts, among them the `table_upper` column of
+  `data/class-a-places.csv`.
 - **Numbers.** Each number was taken from a record file named in the source notes. For this release the numbers of
   the two long files were cross-checked automatically against the project record (numbers of three or more digits).
   `OPEN-173.md`: 328 number mentions (each counted once per section): 273 found in that section's cited source files;

@@ -13,7 +13,8 @@ A blank `absorption` cell means the report gives no separate absorption result f
 published methods: added checks by Theorem 6 of A. R. Calderbank, E. M. Rains, P. W. Shor and N. J. A. Sloane (1998,
 [arXiv:quant-ph/9608006](https://arxiv.org/abs/quant-ph/9608006)); Construction X by P. Lisonek and V. Singh (2014) and M. F. Ezerman et al.
 ([arXiv:2405.15057](https://arxiv.org/abs/2405.15057), Theorem III.4); cutting down by Rains's puncture code
-(E. M. Rains, 1999). The table is Markus Grassl's codetables.de, through Marin Girard's copy `comparison/codetables-2026-11-04.csv` in [MarinAndreGirard/qubit-stabilizer-codes-2026](https://github.com/MarinAndreGirard/qubit-stabilizer-codes-2026) (which accompanies [arXiv:2611.08744](https://arxiv.org/abs/2611.08744); data CC BY 4.0).
+(E. M. Rains, 1999). The table is Markus Grassl's codetables.de, through Marin Girard's snapshot of codetables.de taken 4 November 2026 (`comparison/codetables-2026-11-04.csv` in his repository [MarinAndreGirard/qubit-stabilizer-codes-2026](https://github.com/MarinAndreGirard/qubit-stabilizer-codes-2026), which accompanies [arXiv:2611.08744](https://arxiv.org/abs/2611.08744) and is MIT for code and CC BY 4.0 for his own codes and data; the snapshot itself is Markus Grassl's published data and is not covered by those licences). We quote single cell values from it as cited
+facts.
 
 ## 1. The four leading holds (five routes, all undecided)
 
