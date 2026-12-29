@@ -7,13 +7,14 @@
 
 From 24 to 28 December 2026 a group of AI coding agents searched, under Steven Joseph Johnson's direction, for qubit
 stabilizer codes `[[n,k,d]]` (n up to 256) better than the lower bounds of the public table at
-[codetables.de](https://www.codetables.de/). This repository writes down **where the searches got stuck, what was
+[codetables.de](https://www.codetables.de/), maintained by Markus Grassl. This repository writes down **where the searches got stuck, what was
 tried, and what might be tried next**, so that others can skip the dead ends or do them better. The aim, in the
 publisher's words: "my goal is to further the research".
 
 Nothing here is a claim of a new code. The codes that came out of the work are published separately (see
 [Related repositories](#related-repositories)), with the status word "possibly new" meaning "not found in any public
-source we checked by 29 December 2026". No claim of publication priority is made.
+source we checked by 29 December 2026". No claim of publication priority is made. This repository holds no codes,
+so it has no `verify.py`; the codes and their checking program are in the related repositories.
 
 Words used throughout: **proved** means an exhaustive computation, or a written argument, inside a stated model;
 **searched and not found** means a search that did not cover its whole model and proves nothing; **undecided** means a
@@ -23,11 +24,11 @@ search that stopped at a limit without an answer.
 
 | File | What it is |
 |---|---|
-| [`OPEN-173.md`](OPEN-173.md) | **173 and 174 qubits with 13 checks at distance 4.** How `[[171,158,4]]` and `[[172,159,4]]` were reached, every route tried for `[[173,160,4]]` and `[[174,161,4]]`, what is proved and what was only searched, and seven open questions (first: is there a cap of 29 lines in PG(8,2)? It would give `[[174,161,4]]` at once) |
+| [`OPEN-173.md`](OPEN-173.md) | **173 and 174 qubits with 13 checks at distance 4.** How `[[171,158,4]]` and `[[172,159,4]]` were reached, every route tried for `[[173,160,4]]` and `[[174,161,4]]`, what is proved and what was only searched, and seven open questions and a list of unread sources (Q1 to Q8; the first: is there a cap of 29 lines in PG(8,2)? It would give `[[174,161,4]]` at once) |
 | [`ROUTES-171-172.md`](ROUTES-171-172.md) | whether a published code gives `[[171,158,4]]` or `[[172,159,4]]` by a routine step: no eligible parent for cutting down or Construction X; three added checks on the table's `[[171,161,3]]` and `[[172,162,3]]` proved impossible (Codex), with the absorption part rechecked independently |
-| [`OPEN-ROUTES.md`](OPEN-ROUTES.md) | the 21 routine routes still undecided at other held codes, and the 33 "class A" places where every routine route is closed |
+| [`OPEN-ROUTES.md`](OPEN-ROUTES.md) | the 21 routine routes still undecided at other held codes, and the 33 "class A" places where every routine route from every parent in the 1,689-matrix catalogue is closed (a list of places to search, not a statement that a code exists) |
 | [`DEAD-ENDS.md`](DEAD-ENDS.md) | every search of 24 to 28 December that found nothing, or only codes that follow from published ones: places, method, effort, what each proves, and the lessons |
-| `data/routine-routes-worked.csv` | the 27 routes of `OPEN-ROUTES.md` with verdict and what remains |
+| `data/routine-routes-worked.csv` | the 27 routes of `OPEN-ROUTES.md` with verdict and what remains (a blank `absorption` cell means the report gives no separate absorption result for that route) |
 | `data/class-a-places.csv` | the 33 class A places |
 | `data/base28.txt` | the 28 base lines in 9 bits, in group order, from the deposit of Mohamed Farhan S. (CC BY 4.0, see below) |
 | `data/aut_q28.txt` | four generators of the 1,512 symmetries of the base (as maps of the 9 bits) |
@@ -37,8 +38,8 @@ search that stopped at a limit without an answer.
 The two most useful starting points for someone who wants to continue:
 
 1. **Q1 of `OPEN-173.md`: a cap of 29 lines in 9 bits.** Nothing in the record rules it out. It must share at most 12
-   lines with the known 28, and its symmetry group can only have order `2^a 3^b` (possibly 1). The searches without
-   symmetry never passed 21 lines although 28 exists, so they say nothing about 29; a method that reaches 28 from
+   lines with the known 28 and, if Codex's written argument for one kind of order-5 symmetry holds (not rechecked),
+   its symmetry group has order `2^a 3^b` (possibly 1). The searches without symmetry never passed 21 lines although 28 exists, so they say nothing about 29; a method that reaches 28 from
    scratch in a fair share of restarts is the first thing to build.
 2. **Q2: a repair of the 168-qubit product with a net gain of 5.** Two punctured groups (incomplete list), three
    punctured groups below room -16 in four of six group sets, four to six punctured groups (only sampled), and new
@@ -62,7 +63,11 @@ They take every file name as an argument and need no private path.
 **Tested for this release** (laptop, under a memory-capped launcher): `tagsolve.cs` and `repgen.cs` compiled from these
 copies with the .NET Framework 4 compiler; `tagsolve.exe selftest` passed (86,016 full frames and 2,016 punctured
 frames, every frame a cap, as stated in `OPEN-173.md` 1.4); and the two hard rows of `OPEN-173.md` 2.1 were solved
-again with the compiled copy (3,000,000-step limit, 1,500 MB cap): Release rerun of the two hard rows: <pending, still running at the time of writing; the record's run of the same source closed both, at 384,148 and 416,648 steps in 428 s, peak 55 MB>.
+again with the compiled copy and the release `data/base28.txt` (3,000,000-step limit, 1,500 MB cap, two threads; the
+two rows are the record's file `open173-rerun/rows_g5_t2_two.txt`, not included): both came out INFEASIBLE-search
+(no tags exist, by complete search) at 384,148 and 416,648 steps, in 706 s with a peak of 54.9 MB, exit 0. These are
+the step counts of the record's run of the same source (428 s, peak 55 MB). The `tagsolve.cs` used has the SHA-256
+listed in `SHA256SUMS.txt`.
 
 ## Related repositories
 
@@ -96,7 +101,12 @@ again with the compiled copy (3,000,000-step limit, 1,500 MB cap): Release rerun
 - The public `[[65,54,4]]` codes of Mohamed Farhan S. (same deposit) and of M. de Messieres,
   [doi:10.5281/zenodo.23481970](https://doi.org/10.5281/zenodo.23481970) (19 October 2026, CC BY 4.0).
 - Shortening by the puncture code: E. M. Rains (1999). Construction X for quantum codes: P. Lisonek and V. Singh (2014);
-  M. F. Ezerman et al., [arXiv:2405.15057](https://arxiv.org/abs/2405.15057).
+  M. F. Ezerman et al., [arXiv:2405.15057](https://arxiv.org/abs/2405.15057), Theorem III.4.
+- Adding checks and adding sites (making a logical operator a check, or adding a site, does not lower the distance):
+  A. R. Calderbank, E. M. Rains, P. W. Shor and N. J. A. Sloane, *Quantum error correction via codes over GF(4)*,
+  IEEE Trans. Inf. Theory 44 (1998), [arXiv:quant-ph/9608006](https://arxiv.org/abs/quant-ph/9608006), Theorem 6.
+- The table of best known qubit codes: M. Grassl, [codetables.de](https://www.codetables.de/). The project's frozen
+  copy of it, as read on 4 November 2026, is Marin Girard's copy `comparison/codetables-2026-11-04.csv` in [MarinAndreGirard/qubit-stabilizer-codes-2026](https://github.com/MarinAndreGirard/qubit-stabilizer-codes-2026) (which accompanies [arXiv:2611.08744](https://arxiv.org/abs/2611.08744); data CC BY 4.0).
 - `DEAD-ENDS.md` names, for each struck find, the published code that already gives it (Tang, Wang and Ding; Edel's
   twisted codes; QArena submissions; Crick; Galindo et al.; Volokitin; CertBounds; Zhang, Li and Xing; Dastbasteh and
   Lisonek; Seneviratne and Ezerman; and others), with the source.
@@ -108,7 +118,7 @@ were done almost entirely by AI systems: Anthropic's Claude, OpenAI's Codex and 
 record shows it:
 
 - the 171 and 172 constructions, `repgen`, `tagsolve`, `tag_rank.py`, `capgeom.py` and the rechecks marked "ours":
-  **Claude**, in the laptop chats of 24 to 28 December (the model is not recorded in these files);
+  **Claude**, in interactive sessions on the laptop, 24 to 28 December (the model is not recorded in these files);
 - the drafts of `OPEN-173.md` and `DEAD-ENDS.md` (28 December): **Claude**, as coordinating agent (model not recorded
   in the files); `ROUTES-171-172.md`, `OPEN-ROUTES.md`, the release edits and the independent absorption recheck
   (29 December): **Claude Opus 5.5**;
@@ -116,8 +126,8 @@ record shows it:
   to 2.10, ROUTINE3 and the route proofs of `ROUTES-171-172.md` and `OPEN-ROUTES.md`: **Codex**;
 - the searches of `DEAD-ENDS.md`: Codex and Gemini as named per search there (G-names are Gemini's), with Claude
   helpers for the laptop runs and the map;
-- the geometric and physical pattern ideas of `DEAD-ENDS.md` 4.11 were suggested by the project lead and turned into
-  constructions by the agents.
+- the geometric and physical pattern ideas of `DEAD-ENDS.md` 4.11 (among them the Mobius strip) were suggested by
+  Steven Joseph Johnson, who directed the work, and turned into constructions by the agents.
 
 ## Limits
 
@@ -130,12 +140,17 @@ record shows it:
   public tables and abstracts); papers behind paywalls were not read. Those that may matter are named in the files:
   `OPEN-173.md` Q8 (Li, Fu, Guo and Li 2016; Tonchev 2008; Li and Li 2004; Fu et al. 2015; Guo et al. 2017) and
   `DEAD-ENDS.md` section 6, item 8 (four DOIs).
-- **The table** is the frozen copy of codetables.de of 4 November 2026 used by the project's map, with live checks of
-  single cells where the files say so.
+- **The table** is Markus Grassl's codetables.de as read on 4 November 2026, through Marin Girard's copy `comparison/codetables-2026-11-04.csv` in [MarinAndreGirard/qubit-stabilizer-codes-2026](https://github.com/MarinAndreGirard/qubit-stabilizer-codes-2026) (which accompanies [arXiv:2611.08744](https://arxiv.org/abs/2611.08744); data CC BY 4.0),
+  the copy used by the project's map, with live checks of single cells where the files say so. The copy is not
+  included here; the `table_upper` column of `data/class-a-places.csv` is taken from it.
 - **Numbers.** Each number was taken from a record file named in the source notes. For this release the numbers of
-  the two long files were cross-checked automatically against the project record: in `OPEN-173.md` 328 numbers of three or more digits were looked up, 273 found in the cited
-  source files and 37 elsewhere in the record; the other 8 are code parameters such as `[[171,158,4]]`, read by the
-  checker as one number. Check of `DEAD-ENDS.md`: <pending, still running at the time of writing>. Counts quoted
+  the two long files were cross-checked automatically against the project record (numbers of three or more digits).
+  `OPEN-173.md`: 328 number mentions (each counted once per section): 273 found in that section's cited source files;
+  the other 55 mentions are 45 distinct numbers, 37 found elsewhere in the record and 8 code parameters such as
+  `[[171,158,4]]` that the checker reads as one number. `DEAD-ENDS.md`: 573 number mentions (each counted once per
+  section): 382 found in that section's cited source files; the other 191 mentions are 150 distinct numbers, 100 found
+  elsewhere in the record and 50 code parameters such as `[[255,233,5]]` that the checker reads as one number (all 50
+  read by a reviewer). A match means the digits occur in the file, not that their meaning was checked. Counts quoted
   from the agents' own reports were not all recomputed.
 - **Record files.** The source notes name files of the project's working record, which is not published as a whole.
 

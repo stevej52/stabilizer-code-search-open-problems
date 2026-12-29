@@ -7,7 +7,9 @@ authors:
     given-names: Steven Joseph
 version: "1.0.0"
 date-released: "2026-12-29"
-license: CC-BY-4.0
+license:
+  - CC-BY-4.0
+  - MIT
 repository-code: "https://github.com/stevej52/stabilizer-code-search-open-problems"
 abstract: "Where a search for qubit stabilizer codes [[n,k,d]] with n up to 256 (24 to 28 December 2026) got stuck: every route tried for [[173,160,4]] and [[174,161,4]] beyond the codes [[171,158,4]] and [[172,159,4]], with what is proved and what was only searched; the routine routes from published codes to those two sizes and to other held codes, with the ones still undecided; 33 places where every routine route is closed; and every search that found nothing, with places, methods and effort. The work was done almost entirely by AI systems (Anthropic's Claude, OpenAI's Codex, Google's Gemini) under the publisher's direction. Nothing here is a claim of a new code."
 keywords:

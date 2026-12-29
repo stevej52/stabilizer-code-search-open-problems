@@ -535,7 +535,8 @@ CODEX-APP REBUILD173-* and CODEX-APP Robinson pi (173), and `map\MAP.csv` rows 1
 ## 4. What was not tried, and the next steps (open questions)
 
 - **Q1. Does a cap of 29 lines exist in PG(8,2)?** It would give [[174,161,4]] at once. It must share at most 12
-  lines with the known 28, and its symmetry group must have an order with no prime factor other than 2 and 3.
+  lines with the known 28 and, if Codex's written argument for one kind of order-5 symmetry holds (not rechecked),
+  its symmetry group has order 2^a 3^b (possibly 1).
   - A first step was written as a plan on 28 December, and the record shows no run of it: build a second,
     different search (local search with restarts, no symmetry assumed) and measure how often it reaches the known
     28 from nothing.

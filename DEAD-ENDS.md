@@ -69,7 +69,7 @@ Sources: `code-factory\review\LOOKBACK-2026-12-28.md`, `review\REVIEW-DATA.md`, 
 - "Broken" means a logical operator lighter than the wanted distance was found and checked.
 - "Follows from published work" or "not published, not new": a published code gives it by standard rules, but no
   one has stated the code at that place. We keep these codes and release them with that label.
-- Times are the agent's working minutes from the coordination notes, or the run seconds the program printed. "Seat-minutes" (agent-minutes)
+- Times are the agent's working minutes from the coordination notes, or the run seconds the program printed. Agent-minutes
   add up parallel agents, so two at once count twice.
 
 ## 3. Finds that were struck (and the published code that gives each)
@@ -151,7 +151,7 @@ advantage shown, so the walk was not used for production. Small (15,5) enumerate
 **FAMILIES** (Codex, 21 min). Descendants of 22 of our held codes by the standard steps and by removing groups of
 sites. 18,111 children at 2,787 places; 874 land on 26 open places and all fall short (666 have a weight-3 logical
 where 4 is needed; 208 have distance 4 where 5 is needed). For the twelve large parents, removals are exact only
-through 10 sites. Proved (as the seat states it): from those twelve, direct site removal cannot reach any of the
+through 10 sites. Proved (as the agent states it): from those twelve, direct site removal cannot reach any of the
 214 listed open distance-4 places through 172. This does not settle other constructions or distance-5 goals.
 
 Sources: `map\inputs\tracks\SWEEP1\`, `LINE2\`, `GUIDED\`, `FAMILIES\RESULT.md`.
@@ -184,7 +184,7 @@ classes at 170 lengths) cut down to n <= 256: 522,365 trials, no class fully enu
   samples at 180/138 and 255/214). Laptop: lap01 148,125 (41 and 42 checks, 555.6 s), lap02 960,000 (10 to 17
   checks, 185.0 s), lap03 6,400,000 (160 classes, 18 to 30 checks, 2,645.5 s). lap01, lap02 and the 228,457
   first-sweep matrices were rebuilt on the desktop and every short witness rechecked.
-- Result: 0 hits. The seat's own words: "Striding samples a class, never an exclusion."
+- Result: 0 hits. The agent's own words: "Striding samples a class, never an exclusion."
 
 **G-MAKER4** (Gemini, 89 min; 2,643 s). Binary symplectic quasi-cyclic codes (three forms, index 1 to 4), n 2 to
 256, up to 32 checks: 452,166 candidates, 0 survivors. Of 3,027 queued places, 1,557 complete (but 1,555 of those
@@ -334,8 +334,10 @@ The searches for 171, 172 and 173 qubits at 13 checks, and their tools (`tagsolv
   hexacode tags): proved, no 29-line cap shares 13 or more lines with the public 28-line base (near28, complete
   for removing 7 to 15 lines, 1.3 billion steps at 15); a cap with a symmetry of order 7 or 9 has at most 28 lines;
   order 17 (and 51, 85, 255): 17; order 31: 2. So a cap of 29 or more lines, if one exists, can have symmetries of
-  order 2, 3 and one kind of 5 only. Not completed: order 5 with one block and five fixed bits (17 found), order 3
-  with three, two or one blocks (28, 22, 8 found), order 2 (one kind tried, 24 found). The literature values:
+  order 2, 3 and one kind of 5 only. Settled by Codex's written arguments (not rechecked; see `OPEN-173.md` 2.9):
+  order 5 with one block and five fixed bits gives at most 27 lines (17 found), and order 3 with one block at most 8
+  (8 found); if these hold, order 5 is excluded altogether. Not completed: order 3 with three or two blocks (28 and 22
+  found), order 2 (one kind tried, 24 found). The literature values:
   refereed record 22 lines, public record 28, proven ceiling 42.
 - **FRONTIER** (Codex, 52 min): the "+8" two-petal exchange on the 166 and 167 parents toward [[174,161,4]] and
   [[175,162,4]]. Proved in the saved pinned affine model: all 464,270 relative orientations and all 26,104 reuse
@@ -355,10 +357,11 @@ The searches for 171, 172 and 173 qubits at 13 checks, and their tools (`tagsolv
 Sources: `cap-products\README.md` ("Searches that found nothing above the known sizes", "Past 172", "Typed tag sets",
 "What is already published"), `map\inputs\tracks\FRONTIER\`, `FRONTIER2\RESULT.md`, `codex-wave\BOARD.md`.
 
-### 4.11 Pattern ideas brought in by the project lead
+### 4.11 Pattern ideas suggested by Steven Joseph Johnson
 
-The project lead suggested several geometric and physical patterns as code designs. Each was turned into a precise
-construction, controlled against known codes and searched. Three of the four codes that still stand at the end of
+Steven Joseph Johnson, who directed the work, suggested several geometric and physical patterns as code designs
+(among them the Mobius strip). The agents turned each into a precise construction, controlled it against known codes
+and searched it. Three of the four leading holds at the end of
 28 December came from these ideas: [[118,58,12]] from the gear (GEAR1), [[126,82,9]] from the piano (CHORD2), and
 [[75,43,8]] first from the waves (WAVE1) and again from the arithmetic of check patterns (ARITH-GRID, under which
 the hold file lists it). The fourth, [[218,176,8]], came from the twisted-code line (PRODUCE3). What follows is the
@@ -459,7 +462,7 @@ These negative route tests are what keep our remaining holds on hold. They may s
   held code assumed.
 - Construction X from known parents: 533 of 583 tested routes proved absent (488 Construction X, 45 shortening),
   50 undecided. Adding checks to a published code: one check 96 of 96 absent; two checks 47 of 95 absent, 48
-  undecided; three checks 27 of 93 absent, 66 undecided. At the four standing codes 91 of 96 routes are proved
+  undecided; three checks 27 of 93 absent, 66 undecided. At the four leading holds 91 of 96 routes are proved
   absent; 5 (two or three added checks) are undecided.
 - The shortening target list has 1,697 parent-hold pairs and 0 untested.
 
@@ -470,8 +473,9 @@ Sources: `review\TRACKS.csv` (CUT256), `map\MAP-STATE.md` (passes 6, 9 to 20), `
 
 1. **173 qubits at 13 checks**, and what was tried: see `OPEN-173.md`.
 2. **Is there a cap of 29 lines in 9 bits?** It would give [[174,161,4]] at once. Open in the literature (records 22
-   refereed and 28 public, ceiling 42). Not settled: symmetry of order 5 (one kind), some order-3 cases, order 2,
-   or no symmetry. The unrestricted [[174,161,4]] and [[175,162,4]] are open beyond the FRONTIER model.
+   refereed and 28 public, ceiling 42). Settled by Codex's written arguments (not rechecked): order 5 with one
+   block (at most 27 lines) and order 3 with one block (at most 8 lines). Not settled: order 3 with three or two
+   blocks, order 2, or no symmetry. The unrestricted [[174,161,4]] and [[175,162,4]] are open beyond the FRONTIER model.
 3. **The first open distance-4 places at 9 to 12 checks:** [[23,14,4]], [[37,27,4]], [[61,50,4]], [[111,99,4]]. The
    exchange models are closed; a solution at 61 or 111 must change at least seven sites of our 59 or 109.
 4. **Four tones on the 13 x 13 torus:** the four-tone search left open whether distance 9 is attained at [[169,121]]
@@ -485,9 +489,10 @@ Sources: `review\TRACKS.csv` (CUT256), `map\MAP-STATE.md` (passes 6, 9 to 20), `
    32; QUASI4, open masks on 1,584 distance-6 parents; SHAPE2, the 6 bracketed cut problems; CENSUS1, binary cyclic
    codes above 23 checks and below 195 sites. Sampled classes are not exclusions.
 7. **Where should a new search go?** The map's target list (29,354 places) has no place where every known route from
-   every known parent is proved absent ("class A": 0). 21,676 places have some route untested, 7,678 have no known
+   every known parent is proved absent ("class A": 0, the map's count; ROUTINE3's later screen of all 21,676
+   class C places found 33 class A places on its 1,689-matrix catalogue, see `OPEN-ROUTES.md` section 5). 21,676 places have some route untested, 7,678 have no known
    parent at all. "Untested" does not mean open.
-8. **The five undecided routes to the standing codes** (two or three checks added to a published code, at 118/58/12,
+8. **The five undecided routes to the four leading holds** (two or three checks added to a published code, at 118/58/12,
    126/82/9, 75/43/8 and 218/176/8) and the four paywalled papers on the blocking list for 255/219/7
    (DOIs 10.1007/s10623-024-01552-1, 10.1109/TIT.2026.3727257, 10.1007/s10623-014-9934-8, 10.1109/TIT.2010.2050828).
 9. **Ideas not yet tried:** codes on regular and semi-regular solids; the biology geometries ranked open by one

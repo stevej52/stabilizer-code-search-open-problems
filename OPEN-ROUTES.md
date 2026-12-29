@@ -9,6 +9,11 @@ decided. These are the routes that were worked hardest and are still open. Each 
 The table is in [`data/routine-routes-worked.csv`](data/routine-routes-worked.csv) (27 routes: 21 undecided, 6 proved
 absent). "Parent" is the public code the route starts from; "the table's code" means the matrix printed at that cell of
 codetables.de. "Absorption" means that one of the parent's short logical operators becomes a stabilizer of the child.
+A blank `absorption` cell means the report gives no separate absorption result for that route. The steps are
+published methods: added checks by Theorem 6 of A. R. Calderbank, E. M. Rains, P. W. Shor and N. J. A. Sloane (1998,
+[arXiv:quant-ph/9608006](https://arxiv.org/abs/quant-ph/9608006)); Construction X by P. Lisonek and V. Singh (2014) and M. F. Ezerman et al.
+([arXiv:2405.15057](https://arxiv.org/abs/2405.15057), Theorem III.4); cutting down by Rains's puncture code
+(E. M. Rains, 1999). The table is Markus Grassl's codetables.de, through Marin Girard's copy `comparison/codetables-2026-11-04.csv` in [MarinAndreGirard/qubit-stabilizer-codes-2026](https://github.com/MarinAndreGirard/qubit-stabilizer-codes-2026) (which accompanies [arXiv:2611.08744](https://arxiv.org/abs/2611.08744); data CC BY 4.0).
 
 ## 1. The four leading holds (five routes, all undecided)
 
