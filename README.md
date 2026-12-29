@@ -136,8 +136,9 @@ record shows it:
 - **Pure codes only.** Every impossibility statement about 173 and 174 qubits assumes a pure code inside a stated
   family. An impure `[[173,160,4]]` or `[[174,161,4]]` lies outside all of it. The general questions are open.
 - **Rechecks.** Results marked "Codex, not rechecked" in `OPEN-173.md` were not rerun with a second program. The
-  added-check proof of `ROUTES-171-172.md` is by two implementations of one agent; its detection step had not been
-  rechecked independently at the time of writing (placeholder there).
+  added-check proof of `ROUTES-171-172.md` is by two implementations of one agent, and both its steps were then
+  reproduced by an independent agent's own programs (29 December 2026; the detection step by one run of one method).
+  It covers only the stored codetables.de matrices.
 - **Searches.** Literature and catalogue searches were made by AI agents, on free sources only (arXiv, Zenodo, GitHub,
   public tables and abstracts); papers behind paywalls were not read. Those that may matter are named in the files:
   `OPEN-173.md` Q8 (Li, Fu, Guo and Li 2016; Tonchev 2008; Li and Li 2004; Fu et al. 2015; Guo et al. 2017) and
